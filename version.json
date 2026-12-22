@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/TeachCam-releases/main/TeachCam-v1.4-arm64.apk",
-  "notes": "Added temporal box/label smoothing, dedicated FaceNet face recognition for people, .zip backup export/import, flashlight toggle, and optional TTS voice readout!"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/TeachCam-releases/main/TeachCam-v1.5-arm64.apk",
+  "notes": "Added background update notifications (WorkManager) and PackageInstaller.Session for streamlined 1-tap updates!"
 }
