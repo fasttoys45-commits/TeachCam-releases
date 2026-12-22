@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/TeachCam-releases/main/TeachCam-v1.5.1-arm64.apk",
-  "notes": "Auto-checks for updates whenever you return to TeachCam (no restart needed) and bypasses CDN cache."
+  "versionCode": 8,
+  "versionName": "1.6",
+  "apkUrl": "https://raw.githubusercontent.com/fasttoys45-commits/TeachCam-releases/main/TeachCam-v1.6-arm64.apk",
+  "notes": "Upgraded object detection to MediaPipe EfficientDet-Lite0 (80 classes) with longer box persistence so boxes stay locked onto objects in busy scenes!"
 }
